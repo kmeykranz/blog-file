@@ -46,9 +46,9 @@ date: 2023-10-11
 
 这是一个vercel加速节点，使用是会自动解析至附近可用节点，尽可能的选择优质节点。
 
-**食用方法**：将原来解析至 `cname.vercel.com` 改为 `vercel.cdn.yt-blog.top`（CNAME记录）
+**食用方法**：将原来解析至 `cname.vercel.com` 改为 `vercel.cdn.fgx0.cn`（CNAME记录）
 
->  由[Fgaoxing](https://www.yt-blog.top/)提供，原文链接：[【推一下Vercel加速节点】](https://www.yt-blog.top/9952/)
+>  由[Fgaoxing](https://blog.fgx0.cn/)提供，原文链接：[【推一下Vercel加速节点】](https://blog.fgx0.cn/9952/)
 
 
 
